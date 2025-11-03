@@ -1,9 +1,3 @@
-## IMPORTANT
-
-These instructions apply once PR [#378](https://github.com/freelawproject/free.law/pull/378) is merged. Before that, the page and file paths described here won’t exist yet.
-
----
-
 We store presentations as structured data in JSON so they can appear automatically on the website in the `/presentations/` page. To add a new presentation, you’ll just need to edit one file and optionally upload your slides or other documents.
 
 You'll need to create a PR, but you can do it directly from your browser. Just follow these steps:
