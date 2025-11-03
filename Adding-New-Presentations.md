@@ -13,7 +13,11 @@ You'll need to create a PR, but you can do it directly from your browser. Just f
 3. Click the button to "Edit this file" or press the <kbd>E</kbd> key in your keyboard. The file will now be editable in place.
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/e9baf8c5-ccee-4d73-a0d7-07a6fd9dfa51" />
 
-4. Now you can edit the file and add the new presentations. You can either generate the JSON code [here][json-generator], or copy the following code snippet and fill it in with the appropriate data manually. Add the generated code at the top of the file, but right after the first `[` so newer presentations appear first in the page. **Important**: please note the code snippet below ends with a comma, but the code generated via the JSON generator link will not; you'll want to make sure the presentations are separated by commas!
+4. Now you can edit the file and add the new presentations.
+    1. You can either generate the JSON code [here][json-generator], or copy the following code snippet and fill it in with the appropriate data manually.
+    2. Add the generated code at the top of the file, but right after the first `[` so newer presentations appear first in the page.
+    3. For links to `free.law` pages, don't use the full URL; instead, use everything right _after_ `https://free.law`, for example this page https://free.law/volunteer should be linked as `/volunteer` (don't forget the initial `/`!)
+    3. **Important**: please note the code snippet below ends with a comma, but the code generated via the JSON generator link will not; you'll want to make sure the presentations are separated by commas!
 
 ```
   {
@@ -97,7 +101,7 @@ If the presentation metadata needs to be changed again, you forgot to add someth
 
 3. Edit the file as needed, then click "Commit changes..."
 4. Unlike the first changes, instead of "Create a new branch..." you need to select "Commit directly to the `<your-branch-name>` branch"
-5. That's it, you've updated your PR! The preview will be updated in a few minutes so you can make sure your changes look as expected (please note there will be no new comment this time.)
+5. That's it, you've updated your PR! The preview will be updated in a few minutes so you can make sure your changes look as expected (please note there will be no new comment this time, you'll know it's ready when the PR icon goes from a yellow dot to a green check: <img width="37" height="36" alt="image" src="https://github.com/user-attachments/assets/54b31cf8-0a25-466d-9cee-0f8bc0bf0761" /> )
 
 ### Important notes
 
